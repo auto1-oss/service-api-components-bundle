@@ -1,3 +1,7 @@
+> [!WARNING]
+> **This package is deprecated and no longer maintained.** It will not receive any further
+> updates, bug fixes or security fixes. Do not use it in new projects.
+
 ## Installation
 
 ### config.yml
